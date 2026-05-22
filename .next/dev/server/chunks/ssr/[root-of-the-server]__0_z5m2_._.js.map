@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 10, "column": 0}, "map": {"version":3,"sources":["file:///home/lucas-dev/dev/portfolio/postfeed/pages/_app.tsx"],"sourcesContent":["import type { AppProps } from 'next/app.js';\n\nexport default function App({ Component, pageProps }: AppProps) {\n  return <Component {...pageProps} />;\n}\n"],"names":["App","Component","pageProps"],"mappings":";;;;;;AAEe,SAASA,IAAI,EAAEC,SAAS,EAAEC,SAAS,EAAY;IAC5D,qBAAO,qKAACD;QAAW,GAAGC,SAAS;;;;;;AACjC"}}]
-}
