@@ -6,7 +6,10 @@
     "main": "index.js",
     "scripts": {
         "test": "echo \"Error: no test specified\" && exit 1",
-        "fmt": "prettier . --write"
+        "fmt": "prettier . --write",
+        "dev": "next dev",
+        "build": "next build",
+        "start": "next start"
     },
     "author": "",
     "license": "ISC",
@@ -21,6 +24,9 @@
     "dependencies": {
         "dotenv": "^17.4.2",
         "drizzle-orm": "^0.45.2",
-        "pg": "^8.21.0"
+        "next": "^16.2.6",
+        "pg": "^8.21.0",
+        "react": "^19.2.6",
+        "react-dom": "^19.2.6"
     }
 }
