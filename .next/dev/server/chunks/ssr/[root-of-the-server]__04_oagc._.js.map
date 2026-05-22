@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///home/lucas-dev/dev/portfolio/postfeed/pages/index.tsx"],"sourcesContent":["export default function HomePage() {\n  return (\n    <main>\n      <h1>Postfeed</h1>\n      <p>Hello world.</p>\n    </main>\n  );\n}\n"],"names":["HomePage"],"mappings":";;;;;;AAAe,SAASA;IACtB,qBACE,qKAAC;;0BACC,qKAAC;0BAAG;;;;;;0BACJ,qKAAC;0BAAE;;;;;;;;;;;;AAGT"}}]
+}

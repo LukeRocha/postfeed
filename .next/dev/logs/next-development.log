@@ -1,0 +1,16 @@
+{"timestamp":"00:00:01.621","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:01.621","source":"Server","level":"LOG","message":"  We detected TypeScript in your project and reconfigured your tsconfig.json file for you."}
+{"timestamp":"00:00:01.622","source":"Server","level":"LOG","message":"  The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:\n"}
+{"timestamp":"00:00:01.622","source":"Server","level":"LOG","message":"  \t- lib was set to dom,dom.iterable,esnext"}
+{"timestamp":"00:00:01.623","source":"Server","level":"LOG","message":"  \t- allowJs was set to true"}
+{"timestamp":"00:00:01.623","source":"Server","level":"LOG","message":"  \t- noEmit was set to true"}
+{"timestamp":"00:00:01.623","source":"Server","level":"LOG","message":"  \t- incremental was set to true"}
+{"timestamp":"00:00:01.623","source":"Server","level":"LOG","message":"  \t- include was set to ['next-env.d.ts', '**/*.mts', '**/*.ts', '**/*.tsx']"}
+{"timestamp":"00:00:01.624","source":"Server","level":"LOG","message":"  \t- exclude was set to ['node_modules']"}
+{"timestamp":"00:00:01.624","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:01.624","source":"Server","level":"LOG","message":"  The following mandatory changes were made to your tsconfig.json:\n"}
+{"timestamp":"00:00:01.624","source":"Server","level":"LOG","message":"  \t- esModuleInterop was set to true (requirement for SWC / babel)"}
+{"timestamp":"00:00:01.625","source":"Server","level":"LOG","message":"  \t- moduleResolution was set to bundler (to match modern bundler resolution)"}
+{"timestamp":"00:00:01.625","source":"Server","level":"LOG","message":"  \t- resolveJsonModule was set to true (to match webpack resolution)"}
+{"timestamp":"00:00:01.625","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:02.140","source":"Server","level":"LOG","message":""}
