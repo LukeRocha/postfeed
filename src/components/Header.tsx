@@ -11,9 +11,12 @@ export const Header = () => {
           </a> */}
           <h1>Postfeed</h1>
         </span>
+        <div>
+          <h2 class="text-xl font-bold">A blog platform, minimal, cute, made minimal, for minimal doggos</h2>
+        </div>
         <nav className="flex flex gap-[10px] text-[#8bc34a] text-xl">
-          <a href="#">Home</a>
-          <a href="#">Latest</a>
+          {/* <a href="#">Home</a> */}
+          <a href="#">Explore</a>
           <a href="#">Login</a>
           <a href="#">Register</a>
         </nav>
