@@ -1,7 +1,7 @@
-@import "tailwindcss";
- /* bg #090315 link #8bc34a font #c7d1cd */
- 
- /* 
+@import 'tailwindcss';
+/* bg #090315 link #8bc34a font #c7d1cd */
+
+/* 
  Young serif !
  Libre Baskerville
  Domine
@@ -13,4 +13,3 @@
   Meta/info/data: 13–14px
   Caption/rodapé pequeno: 12–13px 
 */
-
