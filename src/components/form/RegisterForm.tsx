@@ -15,7 +15,7 @@ export const RegisterForm = () => {
     mail: '',
   })
 
-  useEffect(() =>{
+  useEffect(() => {
     console.log(form)
   }, [form])
 
