@@ -1,18 +1,24 @@
 import React, { useState, useEffect } from 'react'
 import { Input } from './Input'
 import { Button } from '../Button'
+import { z } from 'zod'
+import { trpc } from '../../trpc/client'
 
 type RegisterFormData = {
   name: string
   userName: string
-  mail: string
+  email: string
+  // birthDate: Date,
 }
 
 export const RegisterForm = () => {
+  const [isSubmitting, setIsSubmitting] = useState(false)
+  const [errorMessage, setErrorMessage] = useState('')
   const [form, setForm] = useState<RegisterFormData>({
     name: '',
+    // birthDate: ,
     userName: '',
-    mail: '',
+    email: '',
   })
 
   useEffect(() => {
@@ -22,10 +28,20 @@ export const RegisterForm = () => {
   return (
     <>
       <form
-        onSubmit={(e) => {
+        onSubmit={async (e) => {
           e.preventDefault()
+          setIsSubmitting(true)
+          setErrorMessage('')
+
+          try {
+            await trpc.user.register.mutate(form)
+          } catch (error) {
+            setErrorMessage('...')
+          } finally {
+            setIsSubmitting(false)
+          }
         }}
-        className="flex flex-col items-center w-[50%] gap-4 items-start sm: w-[80%] gap-4 sm:m-auto"
+        className="flex flex-col w-[50%] gap-4 items-start sm:w-[95%] gap-4"
       >
         <h1 className="text-2xl font-bold">Join postfeed</h1>
         <Input
@@ -34,6 +50,12 @@ export const RegisterForm = () => {
           value={form.name}
           onChange={(e) => setForm({ ...form, name: e.target.value })}
         />
+        {/* <Input
+          type="number"
+          placeholder="Birth date"
+          value={form.birthDate}
+          onChange={(e) => setForm({ ...form, birthDate: e.target.value })}
+        /> */}
         <span className="flex items-end gap-2">
           <Input
             title="userName"
@@ -49,8 +71,8 @@ export const RegisterForm = () => {
         <Input
           type="text"
           placeholder="Input your e-mail"
-          value={form.mail}
-          onChange={(e) => setForm({ ...form, mail: e.target.value })}
+          value={form.email}
+          onChange={(e) => setForm({ ...form, email: e.target.value })}
         />
         <Button>Submit</Button>
       </form>
