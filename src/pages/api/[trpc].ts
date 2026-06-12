@@ -4,7 +4,7 @@
  */
 import * as trpcNext from '@trpc/server/adapters/next'
 import { appRouter } from '../../trpc/appRouter'
-import { createContext } from '../../trpc/context';
+import { createContext } from '../../trpc/context'
 
 // export API handler
 export default trpcNext.createNextApiHandler({

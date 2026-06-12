@@ -3,7 +3,7 @@ import React from 'react'
 export const Header = () => {
   return (
     <>
-      <header className="flex flex-col gap-4 mb-4">
+      <header className="flex flex-col gap-4 mb-10">
         <span className="flex gap-4 text-3xl font-bold">
           <a href="">ᐕ)੭</a>
           {/* <a href="">
